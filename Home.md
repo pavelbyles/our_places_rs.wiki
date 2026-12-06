@@ -1,6 +1,6 @@
 # Our Places
 
-**Our Places** is a booking platform for short-term rentals of luxury villas and apartments in Jamaica, owned by the project owner and partners. The MVP covers 5 properties. Guests search, price, hold and book stays. Hosts and admins manage listings, rates, bookings, messages and payouts.
+**Our Places** is a booking platform for short-term rentals of luxury villas and apartments in Jamaica, owned by the project owner and partners. Guests search, price, hold and book stays. Hosts and admins manage listings, rates, bookings, messages and payouts.
 
 It is a Rust 2024 monorepo of separate services. Each one deploys to Google Cloud Run and scales to zero when idle. The cold-start budget is under 300 ms at p50 (under 1 s at p95) on 0.25 vCPU and 256 MB.
 
